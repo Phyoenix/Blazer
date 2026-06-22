@@ -1,0 +1,8 @@
+{
+  "name": "ace-render",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "catch2",
+    "openexr"
+  ]
+}
